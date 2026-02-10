@@ -1,3 +1,11 @@
+Binaries/
+Intermediate/
+Saved/
+.vs/
+.vsconfig
+DerivedDataCache/
+
+*.sln
 # Prerequisites
 *.d
 
